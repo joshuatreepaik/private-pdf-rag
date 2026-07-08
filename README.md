@@ -15,7 +15,7 @@ question, and ask an LLM to synthesize a cited answer. Each app offers a
 **Gradio** chat UI and a **command-line REPL**, and both suggest follow-up
 questions to keep exploring.
 
-> Built as a research project with Dr. Guanglin Kang to explore local/private
+> Built as a research project with Dr. Guang Lin to explore local/private
 > RAG pipelines.
 
 ---
