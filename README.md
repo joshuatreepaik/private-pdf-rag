@@ -179,3 +179,7 @@ Python venv) are git-ignored and rebuilt locally on first run.
   chunking would improve boundaries on dense documents.
 - Answers are grounded in the retrieved context and cite sources, but the
   usual LLM caveats apply — verify anything important against the source PDF.
+
+## License
+
+Released under the [MIT License](LICENSE).
