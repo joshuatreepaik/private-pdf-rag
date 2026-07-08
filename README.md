@@ -22,22 +22,7 @@ questions to keep exploring.
 
 ## How it works
 
-```
-                ┌─────────────┐   extract    ┌────────────┐   MiniLM    ┌──────────────┐
-   PDFs  ─────► │  pypdf      │ ───text────► │  chunker   │ ──embed───► │  Chroma DB   │
-                └─────────────┘              └────────────┘             └──────┬───────┘
-                                                                               │
-                                              question ───► retrieve top-k ────┤
-                                                                               ▼
-                                                    ┌───────────────────────────────┐
-                                                    │  vector search  (+ Graph RAG)  │
-                                                    └───────────────┬───────────────┘
-                                                                    ▼
-                                                    ┌───────────────────────────────┐
-                                                    │  LLM synthesizes cited answer  │
-                                                    │  (GPT4All  or  hosted API)     │
-                                                    └───────────────────────────────┘
-```
+![Private PDF RAG pipeline: PDF ingestion → indexing → retrieval → cited answer generation](docs/pipeline.png)
 
 **Pipeline stages**
 
