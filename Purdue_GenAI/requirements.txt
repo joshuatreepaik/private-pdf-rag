@@ -1,0 +1,7 @@
+# Hosted-LLM RAG variant
+openai==1.51.0
+chromadb==0.5.5
+pypdf==5.0.0
+sentence-transformers==3.2.1
+gradio==4.44.0
+python-dotenv==1.0.1

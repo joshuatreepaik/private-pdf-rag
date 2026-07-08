@@ -1,0 +1,19 @@
+# Core
+gpt4all==2.7.0
+chromadb==0.5.5
+pypdf==5.0.0
+
+# Embeddings
+sentence-transformers==3.2.1
+huggingface_hub==0.25.1   # used by download_minilm.py
+
+# UI
+gradio==4.44.0
+
+# Graph RAG 
+spacy==3.7.6
+networkx==3.3
+
+# Utilities
+python-dotenv==1.0.1
+

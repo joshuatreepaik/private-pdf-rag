@@ -1,0 +1,39 @@
+# --- Secrets ---
+.env
+*.env
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- RAG artifacts (regenerated locally; large / machine-specific) ---
+**/chroma_store/
+**/graph_store/
+*.pkl
+GPT4All/models/
+gradio_cached_examples/
+flagged/
+
+# --- User data (bring your own PDFs) ---
+sample_docs/*.pdf
+
+# --- LLM weights ---
+*.gguf
+*.bin
+*.safetensors
+
+# --- OS / editor / tooling ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.claude/
